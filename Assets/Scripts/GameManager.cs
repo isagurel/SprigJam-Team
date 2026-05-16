@@ -3,7 +3,7 @@ using UnityEngine;
 namespace SprigJam
 {
     /// <summary>
-    /// Jam için merkezi oyun yöneticisi. Sahneye boş bir GameObject ekleyip bu scripti bağlayın.
+    /// Jam için merkezi oyun yöneticisi (3D). Sahneye boş bir GameObject ekleyip bu scripti bağlayın.
     /// </summary>
     public class GameManager : MonoBehaviour
     {

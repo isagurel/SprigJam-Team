@@ -1,6 +1,6 @@
 # SprigJam — Ekip Projesi
 
-Unity **2022.3.62f3** | 2D jam projesi
+Unity **2022.3.62f3** | 3D jam projesi
 
 ## Hızlı başlangıç (ekip)
 
